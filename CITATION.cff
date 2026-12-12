@@ -24,14 +24,20 @@ keywords:
   - traducción bilingüe
 preferred-citation:
   type: book
-  title: "Popol Wuj. El Libro de la Comunidad. Traducción en verso, del k'iche' al español"
+  title: "Popol Wuj. El Libro de la Comunidad. A Verse Translation from K'iche' into Spanish (bilingual edition, with Christenson's verse numbering)"
   authors:
     - family-names: "Muñoz"
       given-names: "Alberto"
+    - family-names: "Kuchuma"
+      given-names: "Ixkik'"
   year: 2026
+  version: "2.0"
+  doi: "10.5281/zenodo.25136603"
+  publisher:
+    name: "Zenodo"
   languages:
     - spa
-  url: "https://github.com/ElLibrero/popol-wuj"
+  url: "https://doi.org/10.5281/zenodo.25136603"
 references:
   - type: book
     title: "Popol Vuh: Literal Poetic Version. Translation and Transcription"
