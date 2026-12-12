@@ -79,9 +79,14 @@ Esta edición sigue estrictamente la numeración de los versos de Christenson, t
 
 Para citar un pasaje, se da el número de verso de Christenson (por ejemplo, «vv. 2436-2448»).
 
+Esta edición bilingüe, con el permiso de Allen J. Christenson para Zenodo (12 de diciembre de 2026), está depositada en Zenodo con DOI: Muñoz, A., & Kuchuma, I. (2026). *Popol Wuj. El Libro de la Comunidad. A Verse Translation from K'iche' into Spanish (bilingual edition, with Christenson's verse numbering)* (Version 2.0). Zenodo. <https://doi.org/10.5281/zenodo.25136603>
+
+La versión 1, solo en español y sin el texto k'iche', es: <https://doi.org/10.5281/zenodo.25131829>
+
 <p><img src="assets/h-otras.png" alt="Otras ediciones" width="100%"></p>
 
 - Kindle y pasta blanda en Amazon: [Popol Wuj](https://www.amazon.com/dp/B0HRN4JP1T) · [Cuaderno de lectura](https://www.amazon.com/dp/B0HRM1GFSY). Es el mismo contenido. Amazon no permite libros gratuitos en Kindle, por eso allá tienen precio; aquí se puede leer y bajar sin pagar.
+- Edición bilingüe (v2) y edición solo en español (v1), en Zenodo: <https://doi.org/10.5281/zenodo.25136603> · <https://doi.org/10.5281/zenodo.25131829>.
 - Estudio relacionado en Zenodo: *Los dos Popol Wuj: la ley de Ixkik' y el abrazo de Tojil*, <https://doi.org/10.5281/zenodo.23992975>.
 
 <p><img src="assets/h-ia.png" alt="Aviso sobre el uso de inteligencia artificial" width="100%"></p>

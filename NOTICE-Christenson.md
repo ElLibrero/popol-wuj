@@ -16,6 +16,7 @@ Allen J. Christenson dio su permiso, no exclusivo, para reproducir su transcripc
 
 - **23 de octubre de 2026:** para la edición digital gratuita en GitHub y para Kindle, a un precio de no más de USD 5.
 - **13 de noviembre de 2026:** para una edición impresa en pasta blanda, impresa bajo demanda con Amazon KDP.
+- **12 de diciembre de 2026:** para depositar la edición bilingüe en Zenodo (zenodo.org), con la misma transcripción, el mismo crédito y el mismo aviso de copyright. Respuesta por correo: «You're welcome to deposit in Zenodo.»
 
 Las condiciones: la transcripción se reproduce sin alterar y con su división en versos; se usa la línea de crédito de arriba; y se indica que sigue bajo su copyright.
 
@@ -53,6 +54,7 @@ Allen J. Christenson gave his non-exclusive permission to reproduce his K'iche' 
 
 - **23 October 2026:** for the free digital edition on GitHub and for Kindle, at a price of no more than USD 5.
 - **13 November 2026:** for a paperback edition, printed on demand through Amazon KDP.
+- **12 December 2026:** to deposit the bilingual edition on Zenodo (zenodo.org), with the same transcription, credit line and copyright notice. Reply by email: "You're welcome to deposit in Zenodo."
 
 Conditions: the transcription is reproduced unaltered and with his division into verses; the credit line above is used; and it is stated that the text remains under his copyright.
 

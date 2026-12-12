@@ -7,6 +7,13 @@ authors:
 license: CC-BY-4.0
 date-released: 2026-11-24
 repository-code: "https://github.com/ElLibrero/popol-wuj"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25136603"
+    description: "Edición bilingüe, versión 2.0, en Zenodo."
+  - type: doi
+    value: "10.5281/zenodo.25131829"
+    description: "Edición solo en español (sin el texto k'iche'), versión 1, en Zenodo."
 keywords:
   - Popol Wuj
   - Popol Vuh
